@@ -8,16 +8,20 @@ I study how genetic variation shapes gene regulation and disease. My work brings
 
 ## Now
 
-- **Post-GWAS Intelligence (PGI)** — a catalogue of interpreted genetic associations built with VariantAgent, a multi-agent system that traces each finding back to the underlying analysis. It brings together evidence from 1,041 GWAS for cross-trait comparison.
-- **HemeAtlas** — paired chromatin accessibility and RNA profiles from 1.64 million human hematopoietic cells. With HemeGET, fine-tuned on these data, we predict which transcription-factor partnerships a disease-associated missense variant may disrupt, and in which cell types.
+- **Post-GWAS Intelligence (PGI)**<span class="token entity" title="​">&#8203;</span> — a catalogue of interpreted genetic associations built with VariantAgent, a multi-agent system that traces each finding back to the underlying analysis. It brings together evidence from 1,041 GWAS for cross-trait comparison. [Explore the PGI portal →](https://pgi.aigenomicsyulab.com/)
+- **HemeAtlas** — paired chromatin accessibility and RNA profiles from 1.64 million human hematopoietic cells. With HemeGET, fine-tuned on these data, we predict which transcription-factor partnerships a disease-associated missense variant may disrupt, and in which cell types. [Explore the HemeAtlas atlas →](https://hemeatlas.aigenomicsyulab.com/)
 
 ## Selected publications
 
 † co-first authors
 
-1. Qiao L†, Gu S†, Yang Y†, Han Y†, Li X†, et al. *Scaling genetic discovery through automated post-GWAS interpretation.* bioRxiv, 2026. [doi](https://doi.org/10.64898/2026.10.23.761278)
+1. Qiao L†, Gu S†, Yang Y†, Han Y†, Li X†, et al. *Scaling genetic discovery through automated post-GWAS interpretation.* bioRxiv, 2026. [doi](https://doi.org/10.64898/2026.10.23.761278
+        
+        )
 2. Qiao L†, Hu J†, et al. *AI-driven single-cell multi-omic modeling reveals the regulation of human hematopoiesis and pathogenic rewiring.* In review, 2026.
-3. Chen W†, Qin Y†, **Qiao L†**, et al. *FAM50A drives breast cancer brain metastasis through interaction with C9ORF78.* Sci. Adv. 2025;11(25):eadt3075. [doi](https://doi.org/10.1126/sciadv.adt3075)
+3. Chen W†, Qin Y†, **Qiao L†**, et al. *FAM50A drives breast cancer brain metastasis through interaction with C9ORF78.* Sci. Adv. 2025;11(25):eadt3075. [doi](https://doi.org/10.1126/sciadv.adt3075
+        
+        )
 
 ## Code
 
