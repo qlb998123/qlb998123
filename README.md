@@ -4,12 +4,14 @@ Computational biology · multi-omics · scientific AI
 
 **PhD candidate**, Nankai University — jointly trained at Guangzhou National Laboratory, advised by Prof. Fulong Yu and Prof. Baofa Sun · 2024.09 – present · Guangzhou, China
 
-I study how genetic variation shapes gene regulation and disease. My work brings together single-cell multi-omics, genomic models, and scientific AI agents to connect genetic evidence with biological understanding.
+I study how genetic variation shapes gene regulation and disease. My work brings together single-cell multi-omics, genomic models, and scientific AI agents to connect genetic evidence with biological understanding. I am also interested in lab-in-the-loop systems that bring computation and experiments closer together.
+
+Previously: M.S. at University of Science and Technology of China (2021.09 – 2024.06, with Prof. Xiuwu Bian) · B.S. in Biotechnology at Hefei University of Technology (2017.09 – 2021.06).
 
 ## Now
 
-- **Post-GWAS Intelligence (PGI)** — a catalogue of interpreted genetic associations built with VariantAgent, a multi-agent system that traces each finding back to the underlying analysis. It brings together evidence from 1,041 GWAS for cross-trait comparison. [Explore the PGI portal →](https://pgi.aigenomicsyulab.com/)
-- **HemeAtlas** — paired chromatin accessibility and RNA profiles from 1.64 million human hematopoietic cells. With HemeGET, fine-tuned on these data, we predict which transcription-factor partnerships a disease-associated missense variant may disrupt, and in which cell types. [Explore HemeAtlas →](https://hemeatlas.aigenomicsyulab.com/)
+- **Post-GWAS Intelligence (PGI)** — a framework and catalogue of interpreted genetic associations from 1,041 GWAS, built on VariantAgent, a multi-agent system that traces each finding back to the underlying analysis, so that evidence can be compared across traits. [Explore the PGI portal →](https://pgi.aigenomicsyulab.com/)
+- **HemeAtlas** — paired chromatin accessibility and RNA profiles from 1.64 million human hematopoietic cells. With HemeGET, fine-tuned on these data, and AlphaFold 3, we predict which transcription-factor partnerships a disease-associated missense variant may disrupt, and in which cell types. [Explore HemeAtlas →](https://hemeatlas.aigenomicsyulab.com/)
 
 ## Selected publications
 
