@@ -8,7 +8,7 @@ I study how genetic variation shapes gene regulation and disease. My work brings
 
 ## Now
 
-- **Post-GWAS Intelligence (PGI)**<span class="token entity" title="​">&#8203;</span> — a catalogue of interpreted genetic associations built with VariantAgent, a multi-agent system that traces each finding back to the underlying analysis. It brings together evidence from 1,041 GWAS for cross-trait comparison. [Explore the PGI portal →](https://pgi.aigenomicsyulab.com/)
+- **Post-GWAS Intelligence (PGI)** — a catalogue of interpreted genetic associations built with VariantAgent, a multi-agent system that traces each finding back to the underlying analysis. It brings together evidence from 1,041 GWAS for cross-trait comparison. [Explore the PGI portal →](https://pgi.aigenomicsyulab.com/)
 - **HemeAtlas** — paired chromatin accessibility and RNA profiles from 1.64 million human hematopoietic cells. With HemeGET, fine-tuned on these data, we predict which transcription-factor partnerships a disease-associated missense variant may disrupt, and in which cell types. [Explore the HemeAtlas atlas →](https://hemeatlas.aigenomicsyulab.com/)
 
 ## Selected publications
@@ -26,6 +26,6 @@ I study how genetic variation shapes gene regulation and disease. My work brings
 
 ## Elsewhere
 
-[Website](https://qlb998123.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=CFSSQHcAAAAJ&hl=en) · [CV (PDF)](https://qlb998123.github.io/cv.pdf) · [Email](mailto:qiao_libo@gzlab.ac.cn)
+[Website](https://qlb998123.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=CFSSQHcAAAAJ&hl=en) · [CV (English, PDF)](https://qlb998123.github.io/cv.pdf) · [简历 (中文, PDF)](https://qlb998123.github.io/cv-zh.pdf) · [Email](mailto:qiao_libo@gzlab.ac.cn)
 
 *Last updated: December 2026*
