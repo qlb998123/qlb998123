@@ -2,7 +2,7 @@
 
 Computational biology · multi-omics · scientific AI
 
-**PhD candidate**, Nankai University — jointly trained at Guangzhou National Laboratory, advised by Prof. Fulong Yu and Prof. Baofa Sun · 2024 – present · Guangzhou, China
+**PhD candidate**, Nankai University — jointly trained at Guangzhou National Laboratory, advised by Prof. Fulong Yu and Prof. Baofa Sun · 2024.09 – present · Guangzhou, China
 
 I study how genetic variation shapes gene regulation and disease. My work brings together single-cell multi-omics, genomic models, and scientific AI agents to connect genetic evidence with biological understanding.
 
