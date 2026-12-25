@@ -28,6 +28,6 @@ Previously: M.S. at University of Science and Technology of China (2021.09 – 2
 
 ## Elsewhere
 
-[Website](https://qlb998123.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=CFSSQHcAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0001-7633-4398) · [CV (English, PDF)](https://qlb998123.github.io/cv.pdf) · [简历 (中文, PDF)](https://qlb998123.github.io/cv-zh.pdf) · [Email](mailto:qiao_libo@gzlab.ac.cn)
+[Website](https://qlb998123.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=CFSSQHcAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0001-7633-4398) · [GitHub](https://github.com/qlb998123) · [CV (English, PDF)](https://qlb998123.github.io/cv.pdf) · [简历 (中文, PDF)](https://qlb998123.github.io/cv-zh.pdf) · [Email](mailto:qiao_libo@gzlab.ac.cn)
 
 *Last updated: December 2026*
