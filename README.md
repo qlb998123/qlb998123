@@ -15,8 +15,8 @@ I study how genetic variation shapes gene regulation and disease. My work brings
 
 † co-first authors
 
-1. Qiao L†, Gu S†, Yang Y†, Han Y†, Li X†, et al. *Scaling genetic discovery through automated post-GWAS interpretation.* bioRxiv, 2026. [doi](https://doi.org/10.64898/2026.10.23.761278)
-2. Qiao L†, Hu J†, et al. *AI-driven single-cell multi-omic modeling reveals the regulation of human hematopoiesis and pathogenic rewiring.* Submitted, 2026.
+1. **Qiao L†**, Gu S†, Yang Y†, Han Y†, Li X†, et al. *Scaling genetic discovery through automated post-GWAS interpretation.* bioRxiv, 2026. [doi](https://doi.org/10.64898/2026.10.23.761278)
+2. **Qiao L†**, Hu J†, et al. *AI-driven single-cell multi-omic modeling reveals the regulation of human hematopoiesis and pathogenic rewiring.* Submitted, 2026.
 3. Chen W†, Qin Y†, **Qiao L†**, et al. *FAM50A drives breast cancer brain metastasis through interaction with C9ORF78 to enhance ʟ-asparagine production.* Sci. Adv. 2025;11(25):eadt3075. [doi](https://doi.org/10.1126/sciadv.adt3075)
 
 ## Code
